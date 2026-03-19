@@ -1,0 +1,6 @@
+name: GhostPreventer
+version: 1.0
+main: com.cpores.ghostpreventer.GhostPreventer
+api-version: '1.21'
+depend: [packetevents]
+description: Prevents totem ghosts by delaying player death based on ping and item swaps.
